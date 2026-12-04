@@ -20,7 +20,7 @@
 <text x="300" y="162" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3" text-anchor="end">7</text>
 <circle cx="31" cy="180" r="3" fill="#2EA043"/>
 <text x="44" y="184" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#8B949E" text-anchor="start">Contributions (last year)</text>
-<text x="300" y="184" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3" text-anchor="end">102</text>
+<text x="300" y="184" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3" text-anchor="end">111</text>
 <circle cx="400" cy="115" r="48" fill="none" stroke="#21262D" stroke-width="8"/>
 <circle cx="400" cy="115" r="48" fill="none" stroke="#2EA043" stroke-width="8"/>
 <text x="400" y="117" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#E6EDF3" text-anchor="middle">133</text>
